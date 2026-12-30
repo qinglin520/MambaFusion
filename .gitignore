@@ -1,0 +1,38 @@
+# Data & generated outputs (not tracked)
+data/
+weights/
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv/
+venv/
+env/
+
+# Checkpoints & models
+*.pt
+*.pth
+*.ckpt
+
+# Logs & temporary
+*.log
+runs/
+*.tmp
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / dist
+build/
+dist/
+*.egg-info/
